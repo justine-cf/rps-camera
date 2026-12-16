@@ -1,1 +1,1 @@
-# rus-camera
+# rps-camera
